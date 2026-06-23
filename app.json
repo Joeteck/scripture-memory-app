@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Scripture Memory",
+    "slug": "scripture-memory-app",
+    "version": "1.0.0",
+    "scheme": "scripturememory",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#3D4B8C"
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.joeladeyoju.scripturememory"
+    },
+    "android": {
+      "package": "com.joeladeyoju.scripturememory",
+      "permissions": ["RECEIVE_BOOT_COMPLETED", "SCHEDULE_EXACT_ALARM"]
+    }
+  }
+}
